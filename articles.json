@@ -1,13 +1,18 @@
 [
     {
-        "title": "Un immense Marco Odermatt, le retour d'un miraculé, la poisse pour deux espoirs suisses",
-        "link": "https://www.rts.ch/articles/2026/article/ski-alpin-marco-odermatt-frappe-un-grand-coup-a-beaver-creek-29435376.html",
-        "image": "https://img.rts.ch/articles/2026/image/2e02aa08-29439273.image?w=1200&h=630"
-    },
-    {
         "title": "La RTS prépare un gros coup pour les Mondiaux de ski 2027",
         "link": "https://www.watson.ch/fr/sport/ski-alpin/624474251-la-rts-prepare-un-gros-coup-pour-les-mondiaux-de-ski-2027",
         "image": "https://www.watson.ch/fr/imgdb/8f71/Z1200,675,801,449,320,263/1196554951914908"
+    },
+    {
+        "title": "Une nouvelle équipe de la RTS pour une saison de ski alpin historique",
+        "link": "https://www.rts.ch/entreprise/espace-pro/communiques-de-presse/2026/communique-de-presse/une-nouvelle-equipe-de-la-rts-pour-une-saison-de-ski-alpin-historique-29337444.html",
+        "image": "https://img.rts.ch/entreprise/espace-pro/communiques-de-presse/2026/image/b15f31cb-29337442.image?w=1200&h=630"
+    },
+    {
+        "title": "Voici ce que la RTS a prévu pour les Jeux olympiques 2026",
+        "link": "https://www.watson.ch/fr/sport/ski-alpin/276836776-voici-ce-que-la-rts-a-prevu-pour-les-jeux-olympiques-2026",
+        "image": "https://www.watson.ch/fr/imgdb/4706/Z1200,675,542,361,216,193/5029113583688855"
     },
     {
         "title": "Ski alpin - Slalom de Killington",
@@ -15,18 +20,13 @@
         "image": "https://img.rts.ch/articles/2026/image/ab7e2e4f-29432026.image?w=1200&h=630"
     },
     {
-        "title": "Ski Coupe du monde féminine de ski alpin 2026",
-        "link": "https://tv-programme.com/ski-coupe-du-monde-feminine-de-ski-alpin-sport/epreuve-de-saint-moritz-e1183774",
-        "image": ""
-    },
-    {
         "title": "Mondiaux de ski alpin : un risque à 38 millions pris à l’insu de la population",
         "link": "https://www.bluewin.ch/fr/sport/ski-alpin/les-mondiaux-de-ski-alpin-assures-pour-des-millions-a-l-insu-de-la-population-li.3679522",
         "image": "https://bluewin-prod-sc-images.imgix.net/2026/11/19/30a63e37-a525-4f8b-9c32-39e24558aa16.jpg?w=1024&auto=format&s=6864523b7af8e5979bf261ac3dab3409"
     },
     {
-        "title": "Voici ce que la RTS a prévu pour les Jeux olympiques 2026",
-        "link": "https://www.watson.ch/fr/sport/ski-alpin/276836776-voici-ce-que-la-rts-a-prevu-pour-les-jeux-olympiques-2026",
-        "image": "https://www.watson.ch/fr/imgdb/4706/Z1200,675,542,361,216,193/5029113583688855"
+        "title": "Ski Coupe du monde de ski alpin 2026-2027",
+        "link": "https://tv-programme.com/ski-coupe-du-monde-de-ski-alpin-sport/epreuve-de-val-gardena-e1183663",
+        "image": ""
     }
 ]
