@@ -1,23 +1,13 @@
 [
     {
-        "title": "Crans-Montana assure les Mondiaux de ski à l'insu des citoyens",
-        "link": "https://www.rts.ch/info/regions/valais/2026/article/mondiaux-de-ski-2027-crans-montana-prend-38-millions-de-risque-29420029.html",
-        "image": "https://img.rts.ch/articles/2026/image/cb4b8a7f-29420182.image?w=1200&h=630"
-    },
-    {
-        "title": "Les finalistes sont connus. Marco Odermatt remportera-t-il le trophée une 6e fois de suite chez les messieurs?",
-        "link": "https://www.rts.ch/sport/autres-sports/2026/article/sports-awards-2026-les-finalistes-connus-odermatt-en-lice-29451164.html",
-        "image": "https://img.rts.ch/articles/2026/image/c5586c9a-29451170.image?w=1200&h=630"
+        "title": "Le Français Antoine Azzolin déchu de sa 2e place en slalom à Val d'Isère",
+        "link": "https://www.rts.ch/sport/ski/2026/article/ski-alpin-antoine-azzolin-perd-sa-2e-place-a-val-d-isere-29454207.html",
+        "image": "https://img.rts.ch/articles/2026/image/5bd9caa0-29454212.image?w=1200&h=630"
     },
     {
         "title": "La RTS prépare un gros coup pour les Mondiaux de ski 2027",
         "link": "https://www.watson.ch/fr/sport/ski-alpin/624474251-la-rts-prepare-un-gros-coup-pour-les-mondiaux-de-ski-2027",
         "image": "https://www.watson.ch/fr/imgdb/8f71/Z1200,675,801,449,320,263/1196554951914908"
-    },
-    {
-        "title": "Ski Coupe du monde de ski alpin 2026",
-        "link": "https://tv-programme.com/ski-coupe-du-monde-de-ski-alpin-sport/epreuve-de-bormio-e1186040",
-        "image": ""
     },
     {
         "title": "Un défi «vertigineux» attend ce commentateur de la RTS",
@@ -28,5 +18,15 @@
         "title": "Ski Coupe du monde féminine de ski alpin 2026",
         "link": "https://tv-programme.com/ski-coupe-du-monde-feminine-de-ski-alpin-sport/epreuve-de-gosau-e1185672",
         "image": ""
+    },
+    {
+        "title": "Ski alpin: Crans-Montana annule la descente dames suite à des chutes",
+        "link": "https://www.20min.ch/fr/story/ski-alpin-la-descente-dames-de-crans-montana-annulee-apres-trois-chutes-103496428",
+        "image": "https://media.20min.ch/7/image/2026/01/30/7b5ca925-7ffb-49d3-b399-dd85f52b9c0a.jpg?auto=format%2Ccompress%2Cenhance&fit=max&w=1200&h=1200&rect=0%2C35%2C2329%2C1310&s=8180babd8e451b24dd7da63bf3423a84"
+    },
+    {
+        "title": "La RTS heureuse des audiences",
+        "link": "https://www.blick.ch/fr/sport/jeux-olympiques/jo-2026-la-descente-hommes-epreuve-la-plus-suivie-sur-la-rts/setb63r",
+        "image": "https://images.blick.ch/1/AFyk9l4aHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMtdHJhbnNmb3Jtcy8xL003WGt0a3VUVVJCWHk4M01tUmtZbUl6Tnkxak1tWm1MVFE0TkRBdE9ESTRZUzAyTjJaak9UQTNOelU1TmprdWFuQmxaNUdWQXdBQXpRVjR6UU1VkIGhMAc"
     }
 ]
