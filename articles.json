@@ -1,13 +1,13 @@
 [
     {
-        "title": "Amitié entre rivales: \"Cela fait du bien d'avoir quelqu'un sur le Circuit avec qui débrancher la prise\"",
-        "link": "https://www.rts.ch/sport/ski/2026/article/ski-alpin-camille-rast-et-lara-colturi-amies-et-rivales-29456282.html",
-        "image": "https://img.rts.ch/articles/2026/image/30f55f88-29456277.image?w=1200&h=630"
-    },
-    {
         "title": "Crans-Montana assure les Mondiaux de ski à l'insu des citoyens",
         "link": "https://www.rts.ch/info/regions/valais/2026/article/mondiaux-de-ski-2027-crans-montana-prend-38-millions-de-risque-29420029.html",
         "image": "https://img.rts.ch/articles/2026/image/cb4b8a7f-29420182.image?w=1200&h=630"
+    },
+    {
+        "title": "Lara Colturi en tête devant Camille Rast. La 2e manche est à suivre dès 20h45 sur RTS 2",
+        "link": "https://www.rts.ch/sport/ski/2026/article/slalom-de-courchevel-lara-colturi-mene-devant-camille-rast-29456869.html",
+        "image": "https://img.rts.ch/articles/2026/image/bb9759bd-29457043.image?w=1200&h=630"
     },
     {
         "title": "La RTS prépare un gros coup pour les Mondiaux de ski 2027",
@@ -20,13 +20,13 @@
         "image": ""
     },
     {
-        "title": "Ski Coupe du monde de ski alpin 2026",
-        "link": "https://tv-programme.com/ski-coupe-du-monde-de-ski-alpin-sport/epreuve-de-val-gardena-e1184025",
+        "title": "Ski Coupe du monde féminine de ski alpin 2026",
+        "link": "https://tv-programme.com/ski-coupe-du-monde-feminine-de-ski-alpin-sport/epreuve-de-gosau-e1185672",
         "image": ""
     },
     {
-        "title": "Ski Coupe du monde féminine de ski alpin 2026",
-        "link": "https://tv-programme.com/ski-coupe-du-monde-feminine-de-ski-alpin-sport/epreuve-de-gosau-e1185672",
+        "title": "Ski Coupe du monde de ski alpin 2026",
+        "link": "https://tv-programme.com/ski-coupe-du-monde-de-ski-alpin-sport/epreuve-de-bormio-e1185673",
         "image": ""
     }
 ]
